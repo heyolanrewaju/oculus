@@ -1,0 +1,15 @@
+{
+  "name": "@oculus/blockchain",
+  "version": "0.0.1",
+  "private": true,
+  "type": "module",
+  "main": "src/index.ts",
+  "types": "src/index.ts",
+  "scripts": {
+    "build": "tsc"
+  },
+  "dependencies": {
+    "@oculus/shared": "workspace:*",
+    "starknet": "^10.8.0"
+  }
+}

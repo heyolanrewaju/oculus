@@ -1,0 +1,10 @@
+{
+  "name": "@oculus/engine",
+  "version": "0.0.1",
+  "main": "src/index.ts",
+  "types": "src/index.ts",
+  "dependencies": {
+    "@oculus/shared": "workspace:*",
+    "decimal.js": "^10.6.0"
+  }
+}

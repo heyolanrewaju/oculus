@@ -1,0 +1,20 @@
+{
+  "name": "oculus",
+  "packageManager": "yarn@4.19.0",
+  "private": true,
+  "workspaces": [
+    "apps/*",
+    "packages/*"
+  ],
+  "devDependencies": {
+    "typescript": "^7.0.2",
+    "vite-plus": "^1.9.0"
+  },
+  "scripts": {
+    "dev": "yarn workspace @oculus/bot dev",
+    "test": "yarn workspaces foreach run test",
+    "build": "yarn workspaces foreach -pt run build",
+    "db:push": "yarn workspace @oculus/db drizzle-kit push",
+    "db:generate": "yarn workspace @oculus/db drizzle-kit generate"
+  }
+}

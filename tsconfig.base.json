@@ -1,0 +1,19 @@
+{
+  "compilerOptions": {
+    "strict": true,
+    "composite": true,
+    "target": "esnext",
+    "declaration": true,
+    "module": "preserve",
+    "skipLibCheck": true,
+    "esModuleInterop": true,
+    "moduleResolution": "bundler",
+    "forceConsistentCasingInFileNames": true,
+    "paths": {
+      "@oculus/db": ["./packages/db/src"],
+      "@oculus/shared": ["./packages/shared/src"],
+      "@oculus/engine": ["./packages/engine/src"],
+      "@oculus/blockchain": ["./packages/blockchain/src"]
+    }
+  }
+}

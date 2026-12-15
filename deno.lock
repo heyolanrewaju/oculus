@@ -1,0 +1,68 @@
+{
+  "version": "5",
+  "specifiers": {
+    "jsr:@deno/installer-shell-setup@*": "0.3.4"
+  },
+  "jsr": {
+    "@deno/installer-shell-setup@0.3.4": {
+      "integrity": "48665d1a737d487cce6874bc97bba70a5aeffa7053aca3f60df93c6fab8963b4"
+    }
+  },
+  "workspace": {
+    "packageJson": {
+      "dependencies": [
+        "npm:typescript@^7.0.2",
+        "npm:vite-plus@^1.9.0"
+      ]
+    },
+    "members": {
+      "apps/bot": {
+        "packageJson": {
+          "dependencies": [
+            "npm:@grammyjs/router@latest",
+            "npm:@hono/node-server@^2.1.11",
+            "npm:decimal.js@^10.6.0",
+            "npm:grammy@^1.48.0",
+            "npm:hono@^4.13.23",
+            "npm:vite-plus@^1.9.0"
+          ]
+        }
+      },
+      "packages/blockchain": {
+        "packageJson": {
+          "dependencies": [
+            "npm:starknet@^10.8.0"
+          ]
+        }
+      },
+      "packages/db": {
+        "packageJson": {
+          "dependencies": [
+            "npm:@types/better-sqlite3@^9.6.0",
+            "npm:better-sqlite3@^13.2.0",
+            "npm:drizzle-kit@~0.31.11",
+            "npm:drizzle-orm@~0.45.4"
+          ]
+        }
+      },
+      "packages/engine": {
+        "packageJson": {
+          "dependencies": [
+            "npm:decimal.js@^10.6.0"
+          ]
+        }
+      },
+      "packages/shared": {
+        "packageJson": {
+          "dependencies": [
+            "npm:dotenv@^18.0.10",
+            "npm:p-queue@10",
+            "npm:pino-pretty@^13.0.2",
+            "npm:pino@^10.4.0",
+            "npm:zod@^4.6.7"
+          ]
+        }
+      }
+    }
+  }
+}
